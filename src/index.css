@@ -20,16 +20,12 @@ body {
   line-height: 1.6;
   background-color: var(--color-bg);
   color: var(--color-primary);
+  border-bottom: 2rem solid var(--color-primary);
 }
 
 .container {
   max-width: 110rem;
   margin: 0 auto;
-}
-
-.app {
-  /* max-width: 100rem;
-  margin: 0 auto; */
 }
 
 .header {
@@ -132,6 +128,7 @@ body {
   gap: 2rem;
   margin-top: 4rem;
 }
+
 .menu-item {
   height: 25rem;
   display: grid;
@@ -191,4 +188,66 @@ body {
   background-color: var(--color-secondary);
   padding: 0.5rem 1rem;
   border-radius: 3px;
+}
+
+footer {
+  display: flex;
+  flex-direction: column;
+}
+
+.for-customer-note {
+  background-color: #eceeec;
+  display: flex;
+  align-items: center;
+  gap: 4rem;
+  font-size: 1.6rem;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  border-radius: 9px;
+}
+
+.for-customer-note p {
+  display: flex;
+  flex-direction: column;
+}
+
+.for-customer-note p span:first-of-type {
+  font-weight: 600;
+}
+
+footer button {
+  border: none;
+  font: inherit;
+  font-size: 2rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: inherit;
+  padding: 1rem 3rem;
+  border-radius: 3rem;
+  align-self: center;
+  background-color: var(--color-secondary);
+  margin-bottom: 2rem;
+  cursor: pointer;
+  position: relative;
+}
+footer button:hover {
+  box-shadow: 0 0 1rem rgba(0, 0, 0, 0.3);
+}
+
+footer button::before,
+footer button::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  width: 100%;
+  background-color: var(--color-primary);
+}
+footer button::before {
+  left: 120%;
+}
+footer button::after {
+  right: 120%;
 }
