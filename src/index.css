@@ -127,10 +127,10 @@ body {
   grid-template-columns: repeat(2, 1fr);
   gap: 2rem;
   margin-top: 4rem;
+  padding: 0 1rem;
 }
 
 .menu-item {
-  height: 25rem;
   display: grid;
   grid-template-columns: 0.4fr 0.6fr;
   overflow: hidden;
@@ -250,4 +250,13 @@ footer button::before {
 }
 footer button::after {
   right: 120%;
+}
+
+@media (max-width: 60em) {
+  .section-menu {
+    padding-inline: 6rem;
+  }
+  .menu-list {
+    grid-template-columns: 1fr;
+  }
 }
