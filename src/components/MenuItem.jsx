@@ -23,7 +23,7 @@ export default function MenuItem({ pizza }) {
             <span>|</span>
             <span>{crust}</span>
           </p>
-          <span className="price">₹ {price}</span>
+          <span className="price">₹{price}</span>
         </div>
       </div>
     </li>
